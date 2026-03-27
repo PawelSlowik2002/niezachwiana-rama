@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  /* Kolory specyficzne dla motywu "Niezachwiana Rama" */
+  --color-bg-deep: #111111;
+  --color-surface-dark: #1A1A1A;
+  --color-text-primary: #E2E2E2;
+  --color-text-muted: #A0A0A0;
+  --color-accent-crimson: #D92525;
+
+  /* Nadpisanie domyślnych fontów na mocniejsze i nowoczesne */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Oswald", "Teko", sans-serif;
+}
+
+/* Wymuszenie tła i domyślnego koloru dla body globalnie */
+@layer base {
+  body {
+    background-color: var(--color-bg-deep);
+    color: var(--color-text-primary);
+  }
+}
